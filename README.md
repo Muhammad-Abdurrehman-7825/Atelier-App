@@ -53,8 +53,8 @@ Follow these steps to run the project locally on your machine.
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com
-cd atelier
+git clone https://github.com/Muhammad-Abdurrehman-7825/Atelier-App
+
 ```
 
 ### 2. Backend Setup
